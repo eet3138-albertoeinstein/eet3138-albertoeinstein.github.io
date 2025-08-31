@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Oferta Educativa - Escuela Alberto Einstein N°3138</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        /* Estilos de secciones */
+        section {
+            max-width: 900px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            display: none; /* Ocultas por defecto */
+        }
+
+        section h2 {
+            color: #003366;
+            margin-bottom: 20px;
+        }
+
+        section h3 {
+            color: #0056b3;
+            margin-top: 30px;
+            margin-bottom: 10px;
+        }
+
+        section p, section ul {
+            font-size: 1.1em;
+            color: #333;
+            line-height: 1.5;
+        }
+
+        section ul {
+            margin-left: 20px;
+        }
+
+        /* Menú desplegable */
+        #menu ul {
+            position: relative;
+        }
+
+        #menu ul li {
+            position: relative;
+        }
+
+        #menu ul li ul {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: #003366;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            border-radius: 0 0 5px 5px;
+            min-width: 220px;
+        }
+
+        #menu ul li ul li a {
+            padding: 10px;
+            display: block;
+            color: white;
+            text-decoration: none;
+            font-weight: normal;
+        }
+
+        #menu ul li ul li a:hover {
+            background: #0056b3;
+        }
+
+        #menu ul li:hover ul {
+            display: block; /* Aparece al pasar el mouse */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="img/logo tec.png" alt="Logo de la Escuela" class="logo">
+        <div class="titulo">
+            <h1>Escuela de Educación Técnica<br>Alberto Einstein N°3138</h1>
+            <p>Salta Capital</p>
+        </div>
+    </header>
+
+<nav id="menu">
+    <ul>
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="historia.html">Historia</a></li>
+        <li class="submenu">
+            <a href="#">Oferta Educativa ▾</a>
+            <ul>
+                <li><a href="ciclobasico.html">Ciclo Basico</a></li>
+                <li><a href="electromecanica.html">Electromecánica</a></li>
+                <li><a href="electronica.html">Electronica</a></li>
+            </ul>
+        </li>
+        <li><a href="noticias.html">Noticias</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+</nav>
+
+    <!-- SECCIONES OCULTAS -->
+    <section id="ciclo-basico">
+        <h2>Ciclo Básico</h2>
+        <p>
+            El Ciclo Básico brinda a los estudiantes una formación general en ciencias, matemática, lengua, inglés y tecnología. 
+            Es la base que permite luego elegir entre las especialidades técnicas: Electromecánica y Electrónica.
+        </p>
+    </section>
+
+    <section id="electromecanico">
+        <h2>Técnico Electromecánico</h2>
+        <p>En Salta, el título de Técnico Electromecánico se obtiene a través de la educación secundaria técnica...</p>
+        <p><strong>Alcance del Título:</strong></p>
+        <ul>
+            <li>Formación y Conocimientos: Incluye electricidad, mecánica, ensayos de materiales y equipos electromecánicos.</li>
+            <li>Instalaciones Electromecánicas: Montaje y mantenimiento de instalaciones residenciales, comerciales e industriales.</li>
+            <li>Sistemas de Confort: Instalación y mantenimiento de sistemas de calefacción, aire acondicionado y otros sistemas relacionados.</li>
+            <li>Mantenimiento Industrial: Operación, mantenimiento preventivo y correctivo de maquinaria y equipos electromecánicos.</li>
+            <li>Gestión: Participación en la planificación y gestión de mantenimiento y provisión de insumos técnicos.</li>
+        </ul>
+    </section>
+
+    <section id="electronico">
+        <h2>Técnico Electrónico</h2>
+        <p>En Salta, un título de Técnico Electrónico habilita para trabajar en el diseño, montaje, mantenimiento y operación de sistemas electrónicos...</p>
+        <p><strong>Alcance del Título:</strong></p>
+        <ul>
+            <li>Diseño y Desarrollo: Circuitos electrónicos analógicos y digitales, incluyendo la programación de microcontroladores.</li>
+            <li>Montaje e Instalación: Equipos electrónicos industriales, sistemas electrónicos para informática y redes.</li>
+            <li>Puesta en Marcha y Mantenimiento: Componentes, equipos y sistemas electrónicos.</li>
+            <li>Operación: Equipos de instrumentación electrónica y otros sistemas electrónicos.</li>
+            <li>Gestión: Participar en la gestión de la provisión de insumos y la comercialización de productos electrónicos.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <div class="autoridades">
+            <h3>Autoridades</h3>
+            <ul>
+                <li><strong>Directora:</strong> Lic. Mercedes de los Remedios Sanchez</li>
+                <li><strong>Jefe de Taller:</strong> Prof. Luis Emilio Copa</li>
+                <li><strong>Vicedirectora Turno Diurno:</strong> Prof. Mabel Olazo</li>
+                <li><strong>Vicedirectora Turno Vespertino:</strong> Prof. Gabriela Barrios</li>
+                <li><strong>Secretario:</strong> Sr. Juan Romero</li>
+            </ul>
+        </div>
+        <p>© 2025 Escuela Técnica Alberto Einstein N°3138</p>
+    </footer>
+
+    <script>
+        function mostrar(id) {
+            // Oculta todas las secciones
+            document.querySelectorAll("section").forEach(sec => sec.style.display = "none");
+            // Muestra la seleccionada
+            document.getElementById(id).style.display = "block";
+        }
+    </script>
+</body>
+</html>

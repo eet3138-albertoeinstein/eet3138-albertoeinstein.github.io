@@ -1,0 +1,19 @@
+{
+  "noticias": [
+    {
+      "titulo": "Construcción de Invernadero Inteligente",
+      "descripcion": "Chicos de último año trabajan en la construcción de un invernadero inteligente.",
+      "imagen": "img/invernadero.png"
+    },
+    {
+      "titulo": "Orgullo Salteño en Robótica",
+      "descripcion": "La Escuela Técnica N° 3138 clasificó a la final nacional de la Copa Robótica en Neuquén.",
+      "imagen": "img/robotica.png"
+    },
+    {
+      "titulo": "🎉 108° Aniversario de la Técnica 2",
+      "descripcion": "La gloriosa Técnica 2 celebra su aniversario en agosto, llena de historia y futuro.",
+      "imagen": "img/cumple.png"
+    }
+  ]
+}

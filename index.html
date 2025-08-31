@@ -1,0 +1,105 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio - Escuela Alberto Einstein N°3138</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <img src="img/logo tec.png" alt="Logo de la Escuela" class="logo">
+        <div class="titulo">
+            <h1>Escuela de Educación Técnica<br>Alberto Einstein N°3138</h1>
+            <p>Salta Capital</p>
+        </div>
+    </header>
+
+    <nav id="menu">
+        <ul>
+            <li><a href="inicio.html" class="activo">Inicio</a></li>
+            <li><a href="historia.html">Historia</a></li>
+            <li class="submenu">
+                <a href="#">Oferta Educativa ▾</a>
+                <ul>
+                    <li><a href="ciclobasico.html">Ciclo Basico</a></li>
+                    <li><a href="electromecanica.html">Electromecánica</a></li>
+                    <li><a href="electronica.html">Electronica</a></li>
+                </ul>
+            </li>
+            <li><a href="noticias.html">Noticias</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Título arriba del carrusel -->
+    <div class="bienvenida-carrusel">
+        <h2>BIENVENIDOS A LA E.E.T. ALBERTO EINSTEIN N°3138</h2>
+    </div>
+
+    <!-- 🚀 Carrusel -->
+    <section class="carrusel">
+        <div class="slide">
+            <img src="img/carrusel1.jpg" alt="Foto 1">
+        </div>
+        <div class="slide">
+            <img src="img/carrusel2.jpg" alt="Foto 2">
+        </div>
+        <div class="slide">
+            <img src="img/carrusel3.jpg" alt="Foto 3">
+        </div>
+
+        <!-- Texto centrado en el carrusel -->
+        <div class="texto-carrusel">
+            <p>DONDE SE FORMA EL FUTURO DE NUESTRO PAÍS</p>
+        </div>
+    </section>
+
+<!-- Bienvenida debajo del carrusel -->
+<section class="presentacion">
+    <p>
+        En la Escuela de Educación Técnica N°3138 «Alberto Einstein» contamos con un espacio de aprendizaje amplio,
+        donde se pueden incorporar conocimientos sobre la electrónica y la electromecánica, entre otras especializaciones.
+        También contamos con docentes capacitados y objetivos que sobresalen por encima de otras escuelas técnicas.
+        Nuestra institución tiene el objetivo de formar personas íntegras quienes serán el futuro de nuestro país.
+    </p>
+    <h3>Comprometidos con la excelencia</h3>
+    <p>
+        Las experiencias educativas que la Escuela «Alberto Einstein» ofrece, están diseñadas para que nuestros alumnos
+        se desarrollen dentro y fuera de las aulas. Desde su fundación en 1917, la Escuela siempre ha sido un reflejo
+        de la energía dinámica y vibrante de la zona. Nuestro dedicado equipo de docentes, tanto en el ámbito teórico
+        como práctico, está aquí para ayudar a los alumnos a tener un impacto en el mundo.
+    </p>
+</section>
+
+
+    <footer>
+        <div class="autoridades">
+            <h3>Autoridades</h3>
+            <ul>
+                <li><strong>Directora:</strong> Lic. Mercedes de los Remedios Sanchez</li>
+                <li><strong>Jefe de Taller:</strong> Prof. Luis Emilio Copa</li>
+                <li><strong>Vicedirectora Turno Diurno:</strong> Prof. Mabel Olazo</li>
+                <li><strong>Vicedirectora Turno Vespertino:</strong> Prof. Gabriela Barrios</li>
+                <li><strong>Secretario:</strong> Sr. Juan Romero</li>
+            </ul>
+        </div>
+        <p>© 2025 Escuela Técnica Alberto Einstein N°3138</p>
+    </footer>
+
+    <script>
+        let indice = 0;
+        mostrarSlides();
+
+        function mostrarSlides() {
+            let slides = document.getElementsByClassName("slide");
+            for (let i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            indice++;
+            if (indice > slides.length) {indice = 1}
+            slides[indice-1].style.display = "block";
+            setTimeout(mostrarSlides, 4000);
+        }
+    </script>
+</body>
+</html>
